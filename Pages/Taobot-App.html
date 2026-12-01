@@ -407,13 +407,74 @@
     <main>
         <div class="release-card">
             <div class="header-area">
-                <h1 class="page-title" id="appTitle">TaobotApp v1.7.0 Latest</h1>
+                <h1 class="page-title" id="appTitle">TaobotApp v1.7.3 Latest</h1>
                 <span class="version-badge" id="badgeText">Rilis Terbaru</span>
             </div>
 
             <h2 class="section-title"><span id="secWhatsNew">📱 Apa yang Baru</span></h2>
 
-            <p id="releaseIntro">Pembaruan besar ini memperkenalkan fitur keamanan blockchain yang canggih, antarmuka yang didesain ulang sepenuhnya, dan fitur interaktif TaobotTV yang disempurnakan.</p>
+            <p id="releaseIntro">Versi 1.7.3 membawa dua layanan baru yang besar — WASIC (Sewa ASIC) dan NuxP2P (pasar jual beli NUX antarpengguna) — ditambah mode kirim LITE, layar Pesanan Inscribe, dan banyak peningkatan serta perbaikan di seluruh aplikasi.</p>
+
+            <h2 class="section-title"><span id="r173Title">🎉 Rilis v1.7.3 — 1 Desember 2026</span></h2>
+
+            <h3 class="sub-title"><span id="r173sWasic">⛏️ WASIC — Sewa ASIC</span></h3>
+
+            <ul>
+                <li id="r173w1">⛏️ Layanan sewa daya hash X11 melalui MiningRigRentals untuk menambang Nusacoin (NUX) di Pool Java, tersedia dari menu dApps. NUX hasil tambang dikirim langsung dari pool ke alamat payout pengguna.</li>
+                <li id="r173w2">🔒 Katalog rig dengan harga mulai per rig; pratinjau harga terkunci selama 5 menit dan jendela pembayaran 15 menit setelah pesanan dibuat.</li>
+                <li id="r173w3">💳 Pembayaran melalui transfer bank (Rupiah) atau kripto (BTC, LTC, DOGE) dengan ID transaksi sebagai bukti.</li>
+                <li id="r173w4">📈 Grafik riwayat hashrate rig (24 jam, 7 hari, 14 hari) dan pemilih durasi sewa per jam dan menit.</li>
+                <li id="r173w5">⭐ Penilaian rig oleh penyewa yang sudah selesai menyewa, tampil di katalog dan halaman quote.</li>
+                <li id="r173w6">📊 Halaman monitoring Pool Java (hashrate pool, penambang aktif, blok, pekerja teratas) beserta status jaringan MiningRigRentals.</li>
+                <li id="r173w7">💬 Chat pesanan dengan operator di dalam detail pesanan, sejak pembayaran dicek sampai sewa selesai.</li>
+                <li id="r173w8">🔔 Notifikasi push untuk setiap perubahan status pesanan: terverifikasi, ditolak, rental mulai berjalan, dan sewa selesai.</li>
+                <li id="r173w9">⏩ Perpanjangan sewa (Perpanjang) untuk rental yang sedang berjalan, diajukan paling lambat 30 menit sebelum masa sewa berakhir.</li>
+                <li id="r173w10">📜 Persetujuan syarat &amp; ketentuan dan kebijakan privasi WASIC saat pertama kali membuka layanan.</li>
+            </ul>
+
+            <h3 class="sub-title"><span id="r173sP2p">🤝 NuxP2P — Pasar Jual Beli NUX</span></h3>
+
+            <ul>
+                <li id="r173p1">🛒 Pasar jual beli NUX antarpengguna: pasang penawaran jual atau beli, atau ambil penawaran yang tersedia.</li>
+                <li id="r173p2">🔐 Trade diamankan escrow multisig dengan wasit; dana dilepas setelah pembayaran terkonfirmasi.</li>
+                <li id="r173p3">⚖️ Chat di dalam trade, ruang sengketa bersama wasit, dan unggah bukti pembayaran.</li>
+                <li id="r173p4">🌟 Rating bintang antarpengguna setelah trade selesai.</li>
+                <li id="r173p5">⚡ Escrow Lightning (hold invoice + bond) sebagai jalur pengaman tambahan.</li>
+                <li id="r173p6">📣 Notifikasi push saat trade menemukan pasangan dan saat status trade berubah.</li>
+                <li id="r173p7">📋 Persetujuan syarat &amp; ketentuan dan kebijakan privasi pasar saat pertama kali membuka pasar.</li>
+            </ul>
+
+            <h3 class="sub-title"><span id="r173sMore">🧩 Lainnya</span></h3>
+
+            <ul>
+                <li id="r173m1">🚀 Mode kirim LITE di layar transaksi — pengiriman NUX yang lebih ringan, dengan siaran transaksi melalui electrs.</li>
+                <li id="r173m2">🪨 Layar Pesanan Inscribe untuk melacak pesanan inscribe, lengkap dengan galeri Fun Facts.</li>
+                <li id="r173m3">🗑️ Opsi Hapus Semua Dompet di laci dompet, dilindungi konfirmasi mengetik HAPUS/DELETE.</li>
+                <li id="r173m4">🛡️ Gerbang kebijakan privasi saat aplikasi pertama kali dibuka; halaman syarat dan privasi kini terbuka di dalam aplikasi.</li>
+            </ul>
+
+            <h3 class="sub-title"><span id="r173sUp">⬆️ Peningkatan</span></h3>
+
+            <ul>
+                <li id="r173u1">✨ Layar pembuka bermerek yang singkat (maksimal 3 detik) saat beranda dimuat.</li>
+                <li id="r173u2">📥 Kotak masuk: pilih banyak pesan sekaligus dan hapus semua pesan dengan satu perintah.</li>
+                <li id="r173u3">🔢 Format angka mengikuti bahasa dan lokal yang aktif, dengan pemisah ribuan otomatis saat mengetik jumlah kirim; jumlah hasil pindai kode QR ikut terformat.</li>
+                <li id="r173u4">💱 Kurs NUX/IDR di layar Trading kini diambil langsung dari CoinPaprika.</li>
+                <li id="r173u5">💾 Pilihan node dompet kini tersimpan dengan benar dan tidak kembali ke node bawaan.</li>
+                <li id="r173u6">📺 Pencarian channel TV mengingat posisi gulir terakhir saat dialog ditutup dan dibuka lagi.</li>
+                <li id="r173u7">🗨️ Chat TV: masuk anonim otomatis, hapus pesan sendiri, dan kolom ketik yang diperbarui.</li>
+                <li id="r173u8">🔄 Daftar server TV memiliki sumber cadangan, sehingga daftar saluran tetap muncul walaupun sumber utama sedang kosong.</li>
+                <li id="r173u9">📲 Pembaruan aplikasi (OTA) memiliki jalur cadangan dan memilih paket yang sesuai dengan arsitektur perangkat.</li>
+            </ul>
+
+            <h3 class="sub-title"><span id="r173sFix">🔧 Perbaikan</span></h3>
+
+            <ul>
+                <li id="r173f1">🗄️ File cadangan dompet tidak lagi tertulis dua kali.</li>
+                <li id="r173f2">📐 Sejumlah tampilan teks yang meluber keluar kartu (berita, ijol, WASIC, dan dashboard mining) diperbaiki.</li>
+                <li id="r173f3">🕒 Tanggal dan jam pesanan WASIC kini tampil dalam waktu lokal.</li>
+                <li id="r173f4">🧹 Isi notifikasi koin dirapikan agar lebih mudah dibaca.</li>
+            </ul>
 
             <h2 class="section-title"><span id="secV170">🎉 Rilis v1.7.0</span></h2>
 
@@ -616,10 +677,50 @@
         const translations = {
             id: {
                 topBarHelp: "Nusacoin.org membutuhkan bantuan anda!",
-                appTitle: "TaobotApp v1.7.0 Latest",
+                appTitle: "TaobotApp v1.7.3 Latest",
                 badgeText: "Rilis Terbaru",
                 secWhatsNew: "📱 Apa yang Baru",
-                releaseIntro: "Pembaruan besar ini memperkenalkan fitur keamanan blockchain yang canggih, antarmuka yang didesain ulang sepenuhnya, dan fitur interaktif TaobotTV yang disempurnakan.",
+                releaseIntro: "Versi 1.7.3 membawa dua layanan baru yang besar — WASIC (Sewa ASIC) dan NuxP2P (pasar jual beli NUX antarpengguna) — ditambah mode kirim LITE, layar Pesanan Inscribe, dan banyak peningkatan serta perbaikan di seluruh aplikasi.",
+                r173Title: "🎉 Rilis v1.7.3 — 1 Desember 2026",
+                r173sWasic: "⛏️ WASIC — Sewa ASIC",
+                r173w1: "⛏️ Layanan sewa daya hash X11 melalui MiningRigRentals untuk menambang Nusacoin (NUX) di Pool Java, tersedia dari menu dApps. NUX hasil tambang dikirim langsung dari pool ke alamat payout pengguna.",
+                r173w2: "🔒 Katalog rig dengan harga mulai per rig; pratinjau harga terkunci selama 5 menit dan jendela pembayaran 15 menit setelah pesanan dibuat.",
+                r173w3: "💳 Pembayaran melalui transfer bank (Rupiah) atau kripto (BTC, LTC, DOGE) dengan ID transaksi sebagai bukti.",
+                r173w4: "📈 Grafik riwayat hashrate rig (24 jam, 7 hari, 14 hari) dan pemilih durasi sewa per jam dan menit.",
+                r173w5: "⭐ Penilaian rig oleh penyewa yang sudah selesai menyewa, tampil di katalog dan halaman quote.",
+                r173w6: "📊 Halaman monitoring Pool Java (hashrate pool, penambang aktif, blok, pekerja teratas) beserta status jaringan MiningRigRentals.",
+                r173w7: "💬 Chat pesanan dengan operator di dalam detail pesanan, sejak pembayaran dicek sampai sewa selesai.",
+                r173w8: "🔔 Notifikasi push untuk setiap perubahan status pesanan: terverifikasi, ditolak, rental mulai berjalan, dan sewa selesai.",
+                r173w9: "⏩ Perpanjangan sewa (Perpanjang) untuk rental yang sedang berjalan, diajukan paling lambat 30 menit sebelum masa sewa berakhir.",
+                r173w10: "📜 Persetujuan syarat & ketentuan dan kebijakan privasi WASIC saat pertama kali membuka layanan.",
+                r173sP2p: "🤝 NuxP2P — Pasar Jual Beli NUX",
+                r173p1: "🛒 Pasar jual beli NUX antarpengguna: pasang penawaran jual atau beli, atau ambil penawaran yang tersedia.",
+                r173p2: "🔐 Trade diamankan escrow multisig dengan wasit; dana dilepas setelah pembayaran terkonfirmasi.",
+                r173p3: "⚖️ Chat di dalam trade, ruang sengketa bersama wasit, dan unggah bukti pembayaran.",
+                r173p4: "🌟 Rating bintang antarpengguna setelah trade selesai.",
+                r173p5: "⚡ Escrow Lightning (hold invoice + bond) sebagai jalur pengaman tambahan.",
+                r173p6: "📣 Notifikasi push saat trade menemukan pasangan dan saat status trade berubah.",
+                r173p7: "📋 Persetujuan syarat & ketentuan dan kebijakan privasi pasar saat pertama kali membuka pasar.",
+                r173sMore: "🧩 Lainnya",
+                r173m1: "🚀 Mode kirim LITE di layar transaksi — pengiriman NUX yang lebih ringan, dengan siaran transaksi melalui electrs.",
+                r173m2: "🪨 Layar Pesanan Inscribe untuk melacak pesanan inscribe, lengkap dengan galeri Fun Facts.",
+                r173m3: "🗑️ Opsi Hapus Semua Dompet di laci dompet, dilindungi konfirmasi mengetik HAPUS/DELETE.",
+                r173m4: "🛡️ Gerbang kebijakan privasi saat aplikasi pertama kali dibuka; halaman syarat dan privasi kini terbuka di dalam aplikasi.",
+                r173sUp: "⬆️ Peningkatan",
+                r173u1: "✨ Layar pembuka bermerek yang singkat (maksimal 3 detik) saat beranda dimuat.",
+                r173u2: "📥 Kotak masuk: pilih banyak pesan sekaligus dan hapus semua pesan dengan satu perintah.",
+                r173u3: "🔢 Format angka mengikuti bahasa dan lokal yang aktif, dengan pemisah ribuan otomatis saat mengetik jumlah kirim; jumlah hasil pindai kode QR ikut terformat.",
+                r173u4: "💱 Kurs NUX/IDR di layar Trading kini diambil langsung dari CoinPaprika.",
+                r173u5: "💾 Pilihan node dompet kini tersimpan dengan benar dan tidak kembali ke node bawaan.",
+                r173u6: "📺 Pencarian channel TV mengingat posisi gulir terakhir saat dialog ditutup dan dibuka lagi.",
+                r173u7: "🗨️ Chat TV: masuk anonim otomatis, hapus pesan sendiri, dan kolom ketik yang diperbarui.",
+                r173u8: "🔄 Daftar server TV memiliki sumber cadangan, sehingga daftar saluran tetap muncul walaupun sumber utama sedang kosong.",
+                r173u9: "📲 Pembaruan aplikasi (OTA) memiliki jalur cadangan dan memilih paket yang sesuai dengan arsitektur perangkat.",
+                r173sFix: "🔧 Perbaikan",
+                r173f1: "🗄️ File cadangan dompet tidak lagi tertulis dua kali.",
+                r173f2: "📐 Sejumlah tampilan teks yang meluber keluar kartu (berita, ijol, WASIC, dan dashboard mining) diperbaiki.",
+                r173f3: "🕒 Tanggal dan jam pesanan WASIC kini tampil dalam waktu lokal.",
+                r173f4: "🧹 Isi notifikasi koin dirapikan agar lebih mudah dibaca.",
                 secV170: "🎉 Rilis v1.7.0",
                 subAudio: "🎧 Pemutar & Audio",
                 a1: "🔊 Penguat Audio di LiveTV",
@@ -712,10 +813,50 @@
             },
             en: {
                 topBarHelp: "Nusacoin.org needs your help!",
-                appTitle: "TaobotApp v1.7.0 Latest",
+                appTitle: "TaobotApp v1.7.3 Latest",
                 badgeText: "Latest Release",
                 secWhatsNew: "📱 What's New",
-                releaseIntro: "This major update introduces advanced blockchain security features, a completely redesigned interface, and enhanced interactive TaobotTV features.",
+                releaseIntro: "Version 1.7.3 brings two major new services — WASIC (ASIC Rental) and NuxP2P (a peer-to-peer NUX marketplace) — plus LITE send mode, the Inscribe Orders screen, and many improvements and fixes across the app.",
+                r173Title: "🎉 Release v1.7.3 — December 1, 2026",
+                r173sWasic: "⛏️ WASIC — ASIC Rental",
+                r173w1: "⛏️ X11 hashpower rental service via MiningRigRentals to mine Nusacoin (NUX) on Pool Java, available from the dApps menu. Mined NUX is sent directly from the pool to the user's payout address.",
+                r173w2: "🔒 Rig catalog with starting prices per rig; the price preview is locked for 5 minutes, with a 15-minute payment window after the order is created.",
+                r173w3: "💳 Pay via bank transfer (Rupiah) or crypto (BTC, LTC, DOGE), with the transaction ID as proof of payment.",
+                r173w4: "📈 Rig hashrate history charts (24 hours, 7 days, 14 days) and a rental duration picker by hour and minute.",
+                r173w5: "⭐ Rig ratings from renters who have completed a rental, shown in the catalog and on the quote page.",
+                r173w6: "📊 Pool Java monitoring page (pool hashrate, active miners, blocks, top workers) along with MiningRigRentals network status.",
+                r173w7: "💬 Order chat with the operator inside the order details, from payment verification until the rental ends.",
+                r173w8: "🔔 Push notifications for every order status change: verified, rejected, rental started, and rental finished.",
+                r173w9: "⏩ Rental extension (Extend) for running rentals, which must be requested at least 30 minutes before the rental period ends.",
+                r173w10: "📜 WASIC terms & conditions and privacy policy consent the first time the service is opened.",
+                r173sP2p: "🤝 NuxP2P — NUX Marketplace",
+                r173p1: "🛒 Peer-to-peer NUX marketplace: post a sell or buy offer, or take an available offer.",
+                r173p2: "🔐 Trades are secured by multisig escrow with an arbiter; funds are released once payment is confirmed.",
+                r173p3: "⚖️ In-trade chat, a dispute room with the arbiter, and payment proof upload.",
+                r173p4: "🌟 Star ratings between users after a trade is completed.",
+                r173p5: "⚡ Lightning escrow (hold invoice + bond) as an additional safety route.",
+                r173p6: "📣 Push notifications when a trade is matched and when its status changes.",
+                r173p7: "📋 Marketplace terms & conditions and privacy policy consent the first time the market is opened.",
+                r173sMore: "🧩 Others",
+                r173m1: "🚀 LITE send mode on the transaction screen — a lighter way to send NUX, broadcasting transactions through electrs.",
+                r173m2: "🪨 Inscribe Orders screen to track inscribe orders, complete with a Fun Facts gallery.",
+                r173m3: "🗑️ Delete All Wallets option in the wallet drawer, protected by a confirmation that requires typing HAPUS/DELETE.",
+                r173m4: "🛡️ Privacy policy gate when the app is first opened; the terms and privacy pages now open inside the app.",
+                r173sUp: "⬆️ Improvements",
+                r173u1: "✨ A short branded splash screen (3 seconds max) while the home screen loads.",
+                r173u2: "📥 Inbox: select multiple messages at once and delete all messages with a single command.",
+                r173u3: "🔢 Number formatting follows the active language and locale, with automatic thousands separators while typing the send amount; amounts from scanned QR codes are formatted too.",
+                r173u4: "💱 The NUX/IDR rate on the Trading screen is now fetched directly from CoinPaprika.",
+                r173u5: "💾 The wallet node selection is now saved correctly and no longer reverts to the default node.",
+                r173u6: "📺 TV channel search remembers the last scroll position when the dialog is closed and reopened.",
+                r173u7: "🗨️ TV chat: automatic anonymous sign-in, delete your own messages, and an updated input field.",
+                r173u8: "🔄 The TV server list has a backup source, so the channel list still appears even when the main source is empty.",
+                r173u9: "📲 App updates (OTA) have a fallback route and pick the package that matches the device architecture.",
+                r173sFix: "🔧 Fixes",
+                r173f1: "🗄️ Wallet backup files are no longer written twice.",
+                r173f2: "📐 Fixed several text displays that overflowed their cards (news, ijol, WASIC, and the mining dashboard).",
+                r173f3: "🕒 WASIC order dates and times are now shown in local time.",
+                r173f4: "🧹 Coin notification content was tidied up to be easier to read.",
                 secV170: "🎉 Release v1.7.0",
                 subAudio: "🎧 Player & Audio",
                 a1: "🔊 Audio Booster on LiveTV",
